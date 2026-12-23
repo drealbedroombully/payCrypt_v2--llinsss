@@ -34,6 +34,7 @@ import referralRoutes from "./referrals.js";
 import circuitBreakerRoutes from "./circuitBreaker.js";
 import adminSecurityRoutes from "./adminSecurity.js";
 import billRoutes from "./bills.js";
+import feeRoutes from "./fees.js";
 import { versionHeaders, CURRENT_VERSION, DEPRECATIONS } from "../middleware/apiVersion.js";
 
 const router = express.Router();
@@ -74,6 +75,7 @@ const registerRoutes = (router) => {
   router.use("/circuit-breaker", circuitBreakerRoutes);
   router.use("/admin/security", adminSecurityRoutes);
   router.use("/bills", billRoutes);
+  router.use("/fees", feeRoutes);
 };
 
 /**
